@@ -73,9 +73,3 @@ B.Sc. Computer Science
 ⭐ Thanks for visiting my portfolio!
 
 💡 Always learning, always growing, and building towards the future.
-
----
-
-⭐ Thanks for visiting my portfolio!
-
-💡 Always learning, always growing, and building towards the future.
