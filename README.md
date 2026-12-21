@@ -64,8 +64,15 @@ B.Sc. Computer Science
 
 📫 Connect With Me
 
+- 🌐 Portfolio: "Visit My Portfolio" (https://nisha-siva07.github.io/Nisha-Portfolio/)
 - 📧 Email: nisha.sivakumar0701@gmail.com
 - 🐙 GitHub: "nisha-siva07" (https://github.com/nisha-siva07)
+
+---
+
+⭐ Thanks for visiting my portfolio!
+
+💡 Always learning, always growing, and building towards the future.
 
 ---
 
