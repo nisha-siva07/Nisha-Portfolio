@@ -1,390 +1,471 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Nisha Sivakumar - Computer Science Graduate, Graduate Trainee at TCS and aspiring AWS DevOps Engineer.">
+    <meta name="description" content="Nisha Sivakumar's professional portfolio. Computer Science graduate interested in software development, AWS Cloud and DevOps.">
 
-    <title>Nisha Sivakumar | Portfolio</title>
+    <meta name="author" content="Nisha Sivakumar">
+
+    <title>Nisha Sivakumar | Developer Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- Navigation -->
-    <header>
-        <div class="nav">
+    <header class="header">
+        <nav class="navbar container">
 
-            <h2 class="logo">Nisha Sivakumar</h2>
+            <a href="#home" class="logo">
+                Nisha<span>.</span>
+            </a>
 
-            <nav>
-                <a href="#about">About</a>
-                <a href="#education">Education</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#certifications">Certifications</a>
-                <a href="#contact">Contact</a>
-            </nav>
+            <button class="menu-toggle"
+                    id="menu-toggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                ☰
+            </button>
 
-        </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-        <!-- Hero Section -->
-        <div class="hero">
+            <button class="theme-toggle"
+                    id="theme-toggle"
+                    aria-label="Switch colour theme">
+                ☾
+            </button>
 
-            <div class="hero-text">
-
-                <p class="intro">HELLO, WELCOME TO MY PORTFOLIO</p>
-
-                <h1>Hi, I'm Nisha Sivakumar</h1>
-
-                <h2 class="role">
-                    Graduate Trainee at TCS |
-                    Aspiring AWS DevOps Engineer
-                </h2>
-
-                <p>
-                    A Computer Science graduate interested in
-                    cloud computing, software development and
-                    automation. Currently building my skills in
-                    AWS, Linux and DevOps technologies.
-                </p>
-
-                <a href="#contact" class="btn hire">Contact Me</a>
-
-                <a href="Nisha_Sivakumar_Resume.pdf"
-                   class="btn resume"
-                   download>
-                    Download Resume
-                </a>
-
-            </div>
-
-            <div class="hero-img">
-                <img src="profile.jpg" alt="Nisha Sivakumar">
-            </div>
-
-        </div>
-
+        </nav>
     </header>
 
-    <!-- About Section -->
-    <section id="about" class="section-card">
 
-        <h2 class="section-heading">About Me</h2>
+    <main>
 
-        <div class="section-container about-container">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
 
-            <div class="about-img">
-                <img src="profile.jpg" alt="Nisha Sivakumar">
-            </div>
+            <div class="container hero-content">
 
-            <div class="about-text">
+                <div class="hero-text">
 
-                <p>
-                    Hello! I'm Nisha Sivakumar, a B.Sc. Computer
-                    Science graduate from SCSVMV University.
-                    I currently work as a Graduate Trainee at TCS.
-                </p>
+                    <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
-                <p>
-                    I have an interest in technology, particularly
-                    cloud computing, web development and software
-                    solutions. I enjoy learning new technologies
-                    and developing practical applications.
-                </p>
+                    <h1>
+                        Hi, I'm <span>Nisha Sivakumar</span>
+                    </h1>
 
-                <p>
-                    My current learning focus is AWS and DevOps,
-                    including Linux, Bash scripting, cloud
-                    infrastructure and CI/CD practices.
-                </p>
+                    <h2>
+                        Computer Science Graduate
+                    </h2>
 
-                <p>
-                    My goal is to grow as an AWS DevOps Engineer
-                    by continuously improving my technical
-                    knowledge and gaining hands-on experience.
-                </p>
+                    <p class="hero-description">
+                        Graduate Trainee at TCS with an interest in
+                        software development, AWS Cloud and DevOps.
+                        I enjoy learning new technologies and building
+                        practical projects.
+                    </p>
 
-                <a href="Nisha_Sivakumar_Resume.pdf"
-                   class="btn resume"
-                   download>
-                    Download Resume
-                </a>
+                    <div class="hero-buttons">
 
-            </div>
+                        <a href="#projects" class="btn primary-btn">
+                            Explore Projects
+                        </a>
 
-        </div>
+                        <a href="Nisha_Sivakumar_Resume.pdf"
+                           class="btn secondary-btn"
+                           download>
+                            Download Resume ↓
+                        </a>
 
-    </section>
+                    </div>
 
-    <!-- Education Section -->
-    <section id="education" class="section-card">
+                    <div class="social-links">
+                        <a href="https://github.com/nisha-siva07"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
 
-        <h2 class="section-heading">Education</h2>
+                        <a href="mailto:nisha.sivakumar0701@gmail.com">
+                            Email ↗
+                        </a>
+                    </div>
 
-        <div class="section-container">
+                </div>
 
-            <div class="skill-category">
-
-                <h3>B.Sc. Computer Science</h3>
-
-                <p><strong>University:</strong> SCSVMV University</p>
-
-                <p><strong>Year:</strong> 2025</p>
-
-                <p><strong>Percentage:</strong> 70.64%</p>
-
-                <p><strong>CGPA:</strong> 7.46</p>
+                <div class="hero-image">
+                    <img src="profile.jpg"
+                         alt="Portrait of Nisha Sivakumar">
+                </div>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section-card">
+        <!-- About Section -->
+        <section class="section" id="about">
 
-        <h2 class="section-heading">Technical Skills</h2>
+            <div class="container">
 
-        <div class="section-container">
+                <div class="section-heading">
+                    <p class="eyebrow">GET TO KNOW ME</p>
+                    <h2>About Me</h2>
+                </div>
 
-            <div class="skill-category">
+                <div class="about-card">
 
-                <h3>Programming & Development</h3>
+                    <p>
+                        I am a Computer Science graduate from
+                        SCSVMV University and currently working
+                        as a Graduate Trainee at Tata Consultancy
+                        Services (TCS).
+                    </p>
 
-                <ul>
-                    <li>HTML5 – Semantic web page development.</li>
-                    <li>CSS3 – Responsive layouts and styling.</li>
-                    <li>JavaScript – Website interactivity.</li>
-                    <li>Python – Basic programming and scripting.</li>
-                    <li>Flask – Python web application framework.</li>
-                    <li>MySQL – Relational database management.</li>
-                </ul>
+                    <p>
+                        My technical interests include web
+                        development, programming, databases,
+                        cloud computing and DevOps technologies.
+                    </p>
 
-            </div>
+                    <p>
+                        I believe in continuous learning and
+                        improving my technical knowledge through
+                        hands-on practice and personal projects.
+                    </p>
 
-            <div class="skill-category">
-
-                <h3>Cloud & DevOps</h3>
-
-                <ul>
-                    <li>AWS – Cloud fundamentals and core services.</li>
-                    <li>Linux – Currently learning command-line operations.</li>
-                    <li>Bash – Currently learning shell scripting.</li>
-                    <li>Git & GitHub – Version control.</li>
-                    <li>Docker – Exploring containerization.</li>
-                    <li>CI/CD – Learning automation workflows.</li>
-                    <li>Terraform – Exploring Infrastructure as Code.</li>
-                </ul>
+                </div>
 
             </div>
 
-            <div class="skill-category">
+        </section>
 
-                <h3>Tools</h3>
 
-                <ul>
-                    <li>Visual Studio Code</li>
-                    <li>XAMPP – Local MySQL database environment.</li>
-                    <li>GitHub – Source code management.</li>
-                </ul>
+        <!-- Skills Section -->
+        <section class="section alternate-section" id="skills">
 
-            </div>
+            <div class="container">
 
-            <div class="skill-category">
+                <div class="section-heading">
+                    <p class="eyebrow">MY TECHNICAL KNOWLEDGE</p>
+                    <h2>Technical Skills</h2>
+                </div>
 
-                <h3>Soft Skills</h3>
+                <div class="skills-grid">
 
-                <ul>
-                    <li>Communication – Tamil and English.</li>
-                    <li>Adaptability – Willingness to learn.</li>
-                    <li>Teamwork – Collaborative working.</li>
-                    <li>Organization – Task management.</li>
-                </ul>
+                    <article class="skill-card">
+                        <h3>💻 Programming</h3>
+                        <p>Python (Basic), JavaScript</p>
+                    </article>
 
-            </div>
+                    <article class="skill-card">
+                        <h3>🌐 Web Development</h3>
+                        <p>HTML5, CSS3, JavaScript</p>
+                    </article>
 
-        </div>
+                    <article class="skill-card">
+                        <h3>⚙️ Backend Development</h3>
+                        <p>Python, Flask</p>
+                    </article>
 
-    </section>
+                    <article class="skill-card">
+                        <h3>🗄️ Database</h3>
+                        <p>MySQL</p>
+                    </article>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section-card">
+                    <article class="skill-card">
+                        <h3>☁️ Cloud Computing</h3>
+                        <p>AWS Fundamentals</p>
+                    </article>
 
-        <h2 class="section-heading">Professional Experience</h2>
+                    <article class="skill-card">
+                        <h3>🔧 Development Tools</h3>
+                        <p>Git, GitHub, VS Code, XAMPP</p>
+                    </article>
 
-        <div class="section-container">
+                </div>
 
-            <div class="project-category">
 
-                <h3>Graduate Trainee</h3>
+                <div class="learning-box">
 
-                <p>
-                    <strong>Company:</strong> Tata Consultancy Services (TCS)
-                </p>
+                    <h3>📚 Currently Learning</h3>
 
-                <p>
-                    <strong>Duration:</strong> March 2026 – Present
-                </p>
+                    <div class="learning-tags">
+                        <span>Linux</span>
+                        <span>Bash Scripting</span>
+                        <span>AWS Services</span>
+                        <span>Docker</span>
+                        <span>CI/CD</span>
+                        <span>Terraform</span>
+                        <span>DevOps</span>
+                    </div>
 
-                <p>
-                    Working in an IT environment, developing
-                    professional skills, learning enterprise
-                    processes and gaining practical experience
-                    in technical support and troubleshooting.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section-card">
-
-        <h2 class="section-heading">My Projects</h2>
-
-        <div class="section-container">
-
-            <div class="project-category">
-
-                <h3>District Doctor Database Management System (DDDMS)</h3>
-
-                <p>
-                    <strong>Role:</strong> Full-Stack Developer
-                </p>
-
-                <p>
-                    <strong>Technologies:</strong>
-                    Python, Flask, MySQL, HTML, CSS, JavaScript
-                </p>
-
-                <ul>
-                    <li>Web application connecting doctors, patients and administrators.</li>
-                    <li>Doctor registration, login and profile management.</li>
-                    <li>Patient registration and doctor search.</li>
-                    <li>Appointment booking and approval.</li>
-                    <li>Reviews and feedback management.</li>
-                    <li>Admin management and reporting features.</li>
-                </ul>
+                </div>
 
             </div>
 
-            <div class="project-category">
+        </section>
 
-                <h3>Mini Quiz App</h3>
 
-                <p>
-                    <strong>Role:</strong> Frontend Developer
-                </p>
+        <!-- Experience Section -->
+        <section class="section" id="experience">
 
-                <p>
-                    <strong>Technologies:</strong>
-                    HTML, CSS, JavaScript, JSON
-                </p>
+            <div class="container">
 
-                <ul>
-                    <li>Responsive quiz application with multiple categories.</li>
-                    <li>15 questions in each category.</li>
-                    <li>Countdown timer and score tracking.</li>
-                    <li>Automatic answer reveal.</li>
-                    <li>Sound effects with mute and unmute options.</li>
-                    <li>Local storage support.</li>
-                </ul>
+                <div class="section-heading">
+                    <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
+                    <h2>Experience</h2>
+                </div>
 
-                <a href="https://nisha-siva07.github.io/mini-quiz-app/"
-                   class="project-link"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Project
-                </a>
+                <article class="experience-card">
 
-            </div>
+                    <div class="experience-top">
+                        <div>
+                            <h3>Graduate Trainee</h3>
+                            <p class="company">Tata Consultancy Services (TCS)</p>
+                        </div>
 
-        </div>
+                        <span class="date">March 2026 – Present</span>
+                    </div>
 
-    </section>
+                    <p>
+                        Working as a Graduate Trainee, developing
+                        professional skills, strengthening technical
+                        knowledge and gaining experience in a
+                        corporate IT environment.
+                    </p>
 
-    <!-- Certifications -->
-    <section id="certifications" class="section-card">
-
-        <h2 class="section-heading">Certifications & Achievements</h2>
-
-        <div class="section-container">
-
-            <div class="skill-category">
-
-                <h3>Certifications</h3>
-
-                <ul>
-                    <li>AWS Academy Graduate – Cloud Foundations.</li>
-                    <li>Python Workshop – IIT Bombay, February 2025.</li>
-                </ul>
+                </article>
 
             </div>
 
-            <div class="skill-category">
+        </section>
 
-                <h3>Typewriting Certifications</h3>
 
-                <ul>
-                    <li>English Junior – First Class, February 2023.</li>
-                    <li>English Senior – Second Class, August 2023.</li>
-                    <li>Tamil Junior – First Class with Distinction, February 2024.</li>
-                </ul>
+        <!-- Projects Section -->
+        <section class="section alternate-section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">WHAT I HAVE BUILT</p>
+                    <h2>My Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+
+                        <div class="project-icon">🏥</div>
+
+                        <h3>District Doctor Database Management System</h3>
+
+                        <p>
+                            A web-based application designed to manage
+                            doctors, patients, appointments and
+                            administrative activities.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>MySQL</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card">
+
+                        <div class="project-icon">📝</div>
+
+                        <h3>Mini Quiz App</h3>
+
+                        <p>
+                            An interactive quiz application with
+                            multiple categories, timers, automatic
+                            answer reveal, score tracking and
+                            sound controls.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>JSON</span>
+                        </div>
+
+                        <a href="https://nisha-siva07.github.io/mini-quiz-app/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link">
+                            View Live Project ↗
+                        </a>
+
+                    </article>
+
+                </div>
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section-card">
+        <!-- Education Section -->
+        <section class="section" id="education">
 
-        <h2 class="section-heading">Contact Me</h2>
+            <div class="container">
 
-        <div class="section-container contact-container">
+                <div class="section-heading">
+                    <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+                    <h2>Education</h2>
+                </div>
 
-            <p>
-                Email:
-                <a href="mailto:nisha.sivakumar0701@gmail.com">
-                    nisha.sivakumar0701@gmail.com
-                </a>
-            </p>
+                <article class="education-card">
 
-            <p>
-                Phone:
-                <a href="tel:+917339189888">
-                    +91 73391 89888
-                </a>
-            </p>
+                    <div class="education-icon">🎓</div>
 
-            <p>
-                GitHub:
-                <a href="https://github.com/nisha-siva07"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Visit My GitHub
-                </a>
-            </p>
+                    <div>
+                        <h3>Bachelor of Science in Computer Science</h3>
 
-        </div>
+                        <p>SCSVMV University</p>
 
-    </section>
+                        <p class="date">2025</p>
+
+                        <div class="education-results">
+                            <span>Percentage: 70.64%</span>
+                            <span>CGPA: 7.46</span>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Certifications Section -->
+        <section class="section alternate-section" id="certifications">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">CONTINUOUS LEARNING</p>
+                    <h2>Certifications & Training</h2>
+                </div>
+
+                <div class="certification-grid">
+
+                    <article class="certification-card">
+                        <span>☁️</span>
+                        <h3>AWS Academy Graduate</h3>
+                        <p>Cloud Foundations</p>
+                    </article>
+
+                    <article class="certification-card">
+                        <span>🐍</span>
+                        <h3>Python Workshop</h3>
+                        <p>IIT Bombay | February 2025</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">LET'S CONNECT</p>
+                    <h2>Contact Me</h2>
+                </div>
+
+                <div class="contact-card">
+
+                    <p>
+                        I'm always interested in learning,
+                        connecting with professionals and
+                        exploring opportunities in technology.
+                    </p>
+
+                    <a href="mailto:nisha.sivakumar0701@gmail.com"
+                       class="btn primary-btn">
+                        Send Me an Email
+                    </a>
+
+                    <div class="contact-details">
+
+                        <p>
+                            📧 nisha.sivakumar0701@gmail.com
+                        </p>
+
+                        <p>
+                            🐙
+                            <a href="https://github.com/nisha-siva07"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                GitHub Profile
+                            </a>
+                        </p>
+
+                        <p>
+                            🌐
+                            <a href="https://nisha-siva07.github.io/Nisha-Portfolio/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Personal Portfolio
+                            </a>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
 
     <!-- Footer -->
-    <footer>
-        <p>© 2026 Nisha Sivakumar. All rights reserved.</p>
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                © <span id="year"></span> Nisha Sivakumar.
+                All rights reserved.
+            </p>
+
+            <a href="#home">Back to Top ↑</a>
+
+        </div>
+
     </footer>
+
+
+    <script src="script.js"></script>
 
 </body>
 </html>
